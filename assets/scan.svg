@@ -9,13 +9,13 @@ text{font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#24292f}
 <rect class="a" x="110.0" y="20" width="0.0" height="26" rx="3"/>
 <rect class="k" x="110.0" y="20" width="0.0" height="26" rx="3"/>
 <rect class="s" x="110.0" y="20" width="500.0" height="26" rx="3"/>
-<text class="w" x="360.0" y="38" text-anchor="middle">1</text>
+<text class="w" x="360.0" y="38" text-anchor="middle">2</text>
 <text x="0" y="81">Last 7 days</text>
-<rect class="a" x="110.0" y="64" width="190.3" height="26" rx="3"/>
-<text class="w" x="205.2" y="82" text-anchor="middle">126</text>
-<rect class="k" x="300.3" y="64" width="13.6" height="26" rx="3"/>
-<rect class="s" x="313.9" y="64" width="296.1" height="26" rx="3"/>
-<text class="w" x="462.0" y="82" text-anchor="middle">196</text>
+<rect class="a" x="110.0" y="64" width="187.5" height="26" rx="3"/>
+<text class="w" x="203.8" y="82" text-anchor="middle">126</text>
+<rect class="k" x="297.5" y="64" width="13.4" height="26" rx="3"/>
+<rect class="s" x="310.9" y="64" width="299.1" height="26" rx="3"/>
+<text class="w" x="460.4" y="82" text-anchor="middle">201</text>
 <rect class="a" x="110" y="112" width="10" height="10" rx="2"/>
 <text class="m" x="125" y="122">Apply: nothing rules me out</text>
 <rect class="k" x="300" y="112" width="10" height="10" rx="2"/>
