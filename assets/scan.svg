@@ -6,17 +6,17 @@ text{font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#24292f}
 @media (prefers-color-scheme:dark){text{fill:#e6edf3}.m{fill:#8b949e}.a{fill:#2ea66a}.k{fill:#d29a3a}.s{fill:#e0584a}}
 </style>
 <text x="0" y="37">Last 24 hours</text>
-<rect class="a" x="110.0" y="20" width="240.4" height="26" rx="3"/>
-<text class="w" x="230.2" y="38" text-anchor="middle">25</text>
-<rect class="k" x="350.4" y="20" width="19.2" height="26" rx="3"/>
-<rect class="s" x="369.6" y="20" width="240.4" height="26" rx="3"/>
-<text class="w" x="489.8" y="38" text-anchor="middle">25</text>
+<rect class="a" x="110.0" y="20" width="257.8" height="26" rx="3"/>
+<text class="w" x="238.9" y="38" text-anchor="middle">33</text>
+<rect class="k" x="367.8" y="20" width="23.4" height="26" rx="3"/>
+<rect class="s" x="391.2" y="20" width="218.8" height="26" rx="3"/>
+<text class="w" x="500.6" y="38" text-anchor="middle">28</text>
 <text x="0" y="81">Last 7 days</text>
-<rect class="a" x="110.0" y="64" width="189.0" height="26" rx="3"/>
-<text class="w" x="204.5" y="82" text-anchor="middle">113</text>
-<rect class="k" x="299.0" y="64" width="26.8" height="26" rx="3"/>
-<rect class="s" x="325.7" y="64" width="284.3" height="26" rx="3"/>
-<text class="w" x="467.9" y="82" text-anchor="middle">170</text>
+<rect class="a" x="110.0" y="64" width="210.8" height="26" rx="3"/>
+<text class="w" x="215.4" y="82" text-anchor="middle">121</text>
+<rect class="k" x="320.8" y="64" width="31.4" height="26" rx="3"/>
+<rect class="s" x="352.2" y="64" width="257.8" height="26" rx="3"/>
+<text class="w" x="481.1" y="82" text-anchor="middle">148</text>
 <rect class="a" x="110" y="112" width="10" height="10" rx="2"/>
 <text class="m" x="125" y="122">Apply: nothing rules me out</text>
 <rect class="k" x="300" y="112" width="10" height="10" rx="2"/>
