@@ -23,20 +23,20 @@ I'm graduating in December 2026 and looking for full-time roles in **GTM and rev
 I built [SponsorScope](https://chengwu-data.github.io/sponsorscope/), a job inbox that rules out roles that can't hire an international student. It scans company job boards every day. A GitHub Action in this repo reads what the scan found and rewrites the section below three times a day, so these numbers are real and current, not a screenshot.
 
 <!-- SS:START -->
-<p align="center"><img src="assets/scan.svg?v=1797135923" alt="Apply, Ask first and Skip counts for the last 24 hours and 7 days" width="640"></p>
+<p align="center"><img src="assets/scan.svg?v=1797220005" alt="Apply, Ask first and Skip counts for the last 24 hours and 7 days" width="640"></p>
 
-My scan read **228 company job boards (25,647 open roles)** and found **18 new roles in the last 24 hours**, of which **12** clear my limits. Roles with an Apply verdict in the last 7 days, by direction:
+My scan read **228 company job boards (25,721 open roles)** and found **6 new roles in the last 24 hours**, of which **6** clear my limits. Roles with an Apply verdict in the last 7 days, by direction:
 
 | Direction | Apply roles |
 |---|---:|
-| Product, growth & customer analytics | 17 |
-| Product operations & strategy | 15 |
-| GTM & revenue operations | 14 |
+| Product, growth & customer analytics | 15 |
+| GTM & revenue operations | 13 |
+| Product operations & strategy | 13 |
 | Solutions & value consulting | 13 |
 | AI deployment & automation | 9 |
-| Strategy & business operations | 7 |
+| Strategy & business operations | 6 |
 
-<sub>Updated Dec 12, 2026, 11:25 PM ET by a GitHub Action in this repo.</sub>
+<sub>Updated Dec 13, 2026, 10:46 PM ET by a GitHub Action in this repo.</sub>
 <!-- SS:END -->
 
 ---
