@@ -6,18 +6,18 @@ text{font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#24292f}
 @media (prefers-color-scheme:dark){text{fill:#e6edf3}.m{fill:#8b949e}.a{fill:#2ea66a}.k{fill:#d29a3a}.s{fill:#e0584a}}
 </style>
 <text x="0" y="37">Last 24 hours</text>
-<rect class="a" x="110.0" y="20" width="174.2" height="26" rx="3"/>
-<text class="w" x="197.1" y="38" text-anchor="middle">23</text>
-<rect class="k" x="284.2" y="20" width="53.0" height="26" rx="3"/>
-<text class="w" x="310.8" y="38" text-anchor="middle">7</text>
-<rect class="s" x="337.3" y="20" width="272.7" height="26" rx="3"/>
-<text class="w" x="473.6" y="38" text-anchor="middle">36</text>
+<rect class="a" x="110.0" y="20" width="146.6" height="26" rx="3"/>
+<text class="w" x="183.3" y="38" text-anchor="middle">17</text>
+<rect class="k" x="256.6" y="20" width="43.1" height="26" rx="3"/>
+<text class="w" x="278.1" y="38" text-anchor="middle">5</text>
+<rect class="s" x="299.7" y="20" width="310.3" height="26" rx="3"/>
+<text class="w" x="454.8" y="38" text-anchor="middle">36</text>
 <text x="0" y="81">Last 7 days</text>
-<rect class="a" x="110.0" y="64" width="219.0" height="26" rx="3"/>
-<text class="w" x="219.5" y="82" text-anchor="middle">120</text>
-<rect class="k" x="329.0" y="64" width="29.2" height="26" rx="3"/>
-<rect class="s" x="358.2" y="64" width="251.8" height="26" rx="3"/>
-<text class="w" x="484.1" y="82" text-anchor="middle">138</text>
+<rect class="a" x="110.0" y="64" width="219.5" height="26" rx="3"/>
+<text class="w" x="219.7" y="82" text-anchor="middle">115</text>
+<rect class="k" x="329.5" y="64" width="30.5" height="26" rx="3"/>
+<rect class="s" x="360.0" y="64" width="250.0" height="26" rx="3"/>
+<text class="w" x="485.0" y="82" text-anchor="middle">131</text>
 <rect class="a" x="110" y="112" width="10" height="10" rx="2"/>
 <text class="m" x="125" y="122">Apply: nothing rules me out</text>
 <rect class="k" x="300" y="112" width="10" height="10" rx="2"/>
