@@ -23,18 +23,19 @@ I'm graduating in December 2026 and looking for full-time roles in **GTM and rev
 I built [SponsorScope](https://chengwu-data.github.io/sponsorscope/), a job inbox that rules out roles that can't hire an international student. It scans company job boards every day. A GitHub Action in this repo reads what the scan found and rewrites the section below three times a day, so these numbers are real and current, not a screenshot.
 
 <!-- SS:START -->
-<p align="center"><img src="assets/scan.svg?v=1798659039" alt="Apply, Ask first and Skip counts for the last 24 hours and 7 days" width="640"></p>
+<p align="center"><img src="assets/scan.svg?v=1798684894" alt="Apply, Ask first and Skip counts for the last 24 hours and 7 days" width="640"></p>
 
-My scan read **228 company job boards (23,109 open roles)** and found **14 new roles in the last 24 hours**, of which **4** clear my limits. Roles with an Apply verdict in the last 7 days, by direction:
+My scan read **228 company job boards (22,845 open roles)** and found **9 new roles in the last 24 hours**, of which **4** clear my limits. Roles with an Apply verdict in the last 7 days, by direction:
 
 | Direction | Apply roles |
 |---|---:|
-| Product, growth & customer analytics | 5 |
-| GTM & revenue operations | 2 |
+| Product, growth & customer analytics | 3 |
 | AI deployment & automation | 2 |
+| GTM & revenue operations | 1 |
+| Solutions & value consulting | 1 |
 | Strategy & business operations | 1 |
 
-<sub>Updated Dec 30, 2026, 2:30 PM ET by a GitHub Action in this repo.</sub>
+<sub>Updated Dec 30, 2026, 9:41 PM ET by a GitHub Action in this repo.</sub>
 <!-- SS:END -->
 
 ---
