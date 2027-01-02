@@ -23,9 +23,9 @@ I'm graduating in December 2026 and looking for full-time roles in **GTM and rev
 I built [SponsorScope](https://chengwu-data.github.io/sponsorscope/), a job inbox that rules out roles that can't hire an international student. It scans company job boards every day. A GitHub Action in this repo reads what the scan found and rewrites the section below three times a day, so these numbers are real and current, not a screenshot.
 
 <!-- SS:START -->
-<p align="center"><img src="assets/scan.svg?v=1798833093" alt="Apply, Ask first and Skip counts for the last 24 hours and 7 days" width="640"></p>
+<p align="center"><img src="assets/scan.svg?v=1798857698" alt="Apply, Ask first and Skip counts for the last 24 hours and 7 days" width="640"></p>
 
-My scan read **228 company job boards (24,361 open roles)** and found **3 new roles in the last 24 hours**, of which **0** clear my limits. Roles with an Apply verdict in the last 7 days, by direction:
+My scan read **228 company job boards (22,857 open roles)** and found **2 new roles in the last 24 hours**, of which **0** clear my limits. Roles with an Apply verdict in the last 7 days, by direction:
 
 | Direction | Apply roles |
 |---|---:|
@@ -34,7 +34,7 @@ My scan read **228 company job boards (24,361 open roles)** and found **3 new ro
 | AI deployment & automation | 1 |
 | Solutions & value consulting | 1 |
 
-<sub>Updated Jan 1, 2027, 2:51 PM ET by a GitHub Action in this repo.</sub>
+<sub>Updated Jan 1, 2027, 9:41 PM ET by a GitHub Action in this repo.</sub>
 <!-- SS:END -->
 
 ---
